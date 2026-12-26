@@ -1,0 +1,9 @@
+# secrets and personal settings live on the Kindle, never here
+tuya.json
+tuya-cloud.json
+tinytuya.json
+devices.json
+config.json
+kindle/board/trainboard
+.DS_Store
+router.json
