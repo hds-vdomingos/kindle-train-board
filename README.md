@@ -54,8 +54,8 @@ The Kindle can't be reached while it is asleep.
 ### 2. Get the code and build it
 
 ```
-git clone https://github.com/hds-vdomingos/kindle-train-board.git
-cd kindle-train-board/kindle/board
+git clone https://github.com/hds-vdomingos/kindle-kt4-dashboard.git
+cd kindle-kt4-dashboard/kindle/board
 go test ./...
 CGO_ENABLED=0 GOOS=linux GOARCH=arm GOARM=7 go build -trimpath -ldflags="-s -w" -o trainboard .
 ```
