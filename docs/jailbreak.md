@@ -84,7 +84,7 @@ Restart and check that `ssh -i ~/.ssh/kindle_ed25519 root@<kindle-ip>` gets in. 
 only, not the password. It can need a few minutes after boot, and it is unreachable while the Kindle
 sleeps.
 
-Next: [install the dashboard](../README.md#set-up).
+Next: [install the dashboard](../README.md#2-get-the-code-and-build-it).
 
 ## Undoing it
 
